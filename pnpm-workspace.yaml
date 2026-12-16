@@ -1,0 +1,7 @@
+packages:
+  - shared
+  - agent
+  - sellers
+  - web
+onlyBuiltDependencies:
+  - esbuild

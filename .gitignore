@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# local dev runtime (anvil pid/log, generated local keys, agent key file, event log)
+.dev/
+
+# build output
+node_modules/
+.next/
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+contracts/broadcast/*/dry-run/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store

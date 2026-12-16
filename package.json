@@ -1,0 +1,21 @@
+{
+  "name": "vaultmind",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VaultMind: an AI research agent with its own onchain wallet and owner-set, onchain-enforced spending rules.",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "contracts:test": "cd contracts && forge test",
+    "dev:up": "bash scripts/dev-up.sh",
+    "dev:down": "bash scripts/dev-down.sh",
+    "sellers": "pnpm --filter @vaultmind/sellers start",
+    "agent": "pnpm --filter @vaultmind/agent start",
+    "rotator": "pnpm --filter @vaultmind/agent rotator",
+    "web": "pnpm --filter @vaultmind/web dev",
+    "demo": "bash scripts/demo.sh"
+  }
+}
